@@ -7,32 +7,40 @@ I'm particularly interested in exploring datasets, identifying patterns, visuali
 
 I'm continuously developing my technical skills through practical exercises, personal projects, and working with real-world datasets.
 
+## 🛠️ Technical Skills & Tools
 
-### 🛠️ Technical Skills & Tools
-
-#### 📊 Data Analysis & Visualization
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="45" height="45" alt="Pandas"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="45" height="45" alt="NumPy"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="45" height="45" alt="Matplotlib"/>
+### 🌐 Data Extraction & Web Scraping
+<p align="left">
+  <img src="https://cdn.simpleicons.org/beautifulsoup4/green" width="45" height="45" alt="Beautiful Soup"/>
 </p>
+*Extracting data from websites using Beautiful Soup.*
 
-#### 🗄️ Databases
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/>
+### 🐍 Data Analysis & Programming
+<p align="left">
+  <img src="https://cdn.simpleicons.org/python/3776AB" width="45" height="45" alt="Python"/>
+  <img src="https://cdn.simpleicons.org/numpy/013243" width="45" height="45" alt="NumPy"/>
+  <img src="https://cdn.simpleicons.org/pandas/150458" width="45" height="45" alt="Pandas"/>
+  <img src="https://cdn.simpleicons.org/matplotlib/11557C" width="45" height="45" alt="Matplotlib"/>
 </p>
+*Data manipulation, analysis, and visualization.*
 
-#### 📈 Business Intelligence & Visualization
-<p>
+### 📊 Business Intelligence & Data Visualization
+<p align="left">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
 </p>
+*Creating dashboards, reports, and interactive visualizations.*
 
-#### 💻 Development Tools
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="45" height="45" alt="Jupyter"/>
+### 🗄️ Database Management
+<p align="left">
+  <img src="https://cdn.simpleicons.org/mysql/4479A1" width="45" height="45" alt="MySQL"/>
+</p>
+*Querying, managing, and exploring databases.*
+
+### 💻 Development & Version Control
+<p align="left">
+  <img src="https://cdn.simpleicons.org/git/F05032" width="45" height="45" alt="Git"/>
+  <img src="https://cdn.simpleicons.org/github/181717" width="45" height="45" alt="GitHub"/>
+  <img src="https://cdn.simpleicons.org/jupyter/F37626" width="45" height="45" alt="Jupyter Notebook"/>
 </p>
