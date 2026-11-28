@@ -10,19 +10,15 @@ I'm continuously developing my technical skills through practical exercises, per
 ## 🛠️ Technical Skills & Tools
 
 ### 🌐 Data Extraction & Web Scraping
-<p align="left">
-  <img src="https://cdn.simpleicons.org/beautifulsoup4/green" width="45" height="45" alt="Beautiful Soup"/>
-</p>
-*Extracting data from websites using Beautiful Soup.*
+<img src="https://img.shields.io/badge/Beautiful%20Soup-Web%20Scraping-2E8B57?style=for-the-badge" alt="Beautiful Soup"/>
 
 ### 🐍 Data Analysis & Programming
-<p align="left">
-  <img src="https://cdn.simpleicons.org/python/3776AB" width="45" height="45" alt="Python"/>
-  <img src="https://cdn.simpleicons.org/numpy/013243" width="45" height="45" alt="NumPy"/>
-  <img src="https://cdn.simpleicons.org/pandas/150458" width="45" height="45" alt="Pandas"/>
-  <img src="https://cdn.simpleicons.org/matplotlib/11557C" width="45" height="45" alt="Matplotlib"/>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="45" height="45" alt="Pandas"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="45" height="45" alt="NumPy"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="45" height="45" alt="Matplotlib"/>
 </p>
-*Data manipulation, analysis, and visualization.*
 
 ### 📊 Business Intelligence & Data Visualization
 <p align="left">
@@ -30,13 +26,11 @@ I'm continuously developing my technical skills through practical exercises, per
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
 </p>
-*Creating dashboards, reports, and interactive visualizations.*
 
 ### 🗄️ Database Management
-<p align="left">
-  <img src="https://cdn.simpleicons.org/mysql/4479A1" width="45" height="45" alt="MySQL"/>
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/>
 </p>
-*Querying, managing, and exploring databases.*
 
 ### 💻 Development & Version Control
 <p align="left">
